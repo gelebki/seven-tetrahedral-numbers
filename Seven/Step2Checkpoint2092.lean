@@ -1,0 +1,3 @@
+import Step2Checkpoint1907
+import GroupMoreChecks
+#print axioms Tetrahedral.Step2Pivots.extra_case_1815

@@ -1,0 +1,11 @@
+import LargerFiveTableDefs
+
+namespace Tetrahedral.Stage2FiveMore
+open Tetrahedral.Step2Pivots Det21
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+theorem cube40_00 : Cube 40 0 0 := by decide +kernel
+theorem cube40_01 : Cube 40 0 1 := by decide +kernel
+theorem cube40_10 : Cube 40 1 0 := by decide +kernel
+theorem cube40_11 : Cube 40 1 1 := by decide +kernel
+end Tetrahedral.Stage2FiveMore

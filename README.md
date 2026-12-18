@@ -31,3 +31,17 @@ Tetrahedral.seven_tetrahedral_all (n : ℕ) (hn : 0 < n) : Simplex.SumOfAtMost 3
 ```
 
 Verify.lean also checks the explicit list formulation by definitional equality. The author's Intel macOS rebuild used Lean 4.37.0-rc1, Python 3.12 and cached Mathlib dependencies. All project modules were compiled from source. The build exited with status 0.
+
+## Verification record
+
+The [environment record](verification/environment.txt) identifies the author's Mac toolchain and the SHA-256 digests of the source manifest, verifier and final theorem file. The [row audit](verification/AuditRows.log) contains exactly 115 reports, one per row plus the finite bound, the all-rows implication and the final theorem. See the [theorem log](verification/SevenTetrahedral.log) and [verifier log](verification/Verify.log).
+
+After a successful build, run the following from the Seven directory to repeat the final check and compare the audit with the recorded results.
+
+```sh
+lake env sh -c 'LEAN_PATH="$PWD/.proof-build/objects:$LEAN_PATH" lean -j1 -DElab.async=false Verify.lean'
+diff -u ../verification/AuditRows.log .proof-build/AuditRows.log
+diff -u ../verification/Verify.log .proof-build/Verify.log
+```
+
+AI tools assisted with mathematical exploration, certificate generation and formalization. Lean checks the proof terms from the supplied source files.

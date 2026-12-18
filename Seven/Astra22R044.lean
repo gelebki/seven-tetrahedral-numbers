@@ -1,0 +1,56 @@
+import AstraQuad
+import Astra22R300
+import Astra22R301
+import Astra22R302
+import Astra22R303
+import Astra22R304
+import Astra22R305
+import Astra22R306
+import Astra22R307
+import Astra22R308
+import Astra22R309
+import Astra22R310
+import Astra22R311
+import Astra22R312
+import Astra22R313
+import Astra22R314
+import Astra22R315
+import Astra22R316
+import Astra22R317
+import Astra22R318
+import Astra22R319
+import Astra22R320
+import Astra22R321
+import Astra22R322
+import Astra22R323
+import Astra22R324
+import Astra22R325
+import Astra22R326
+import Astra22R327
+import Astra22R328
+import Astra22R329
+import Astra22R330
+import Astra22R331
+import Astra22R332
+import Astra22R333
+import Astra22R334
+import Astra22R335
+import Astra22R336
+import Astra22R337
+import Astra22R338
+import Astra22R339
+import Astra22R340
+import Astra22R341
+import Astra22R342
+import Astra22R343
+import Astra22R344
+import Astra22R345
+import Astra22R346
+import Astra22R347
+import Astra22R348
+namespace Tetrahedral.Stage3.Astra22R044
+set_option maxHeartbeats 0
+theorem rootShard22R044Sound : ∀ i j : ℕ, (gridSquare 45056 122880 2048).contains i j → GridCellSound i j :=
+  (quadCompose 45056 122880 1024 (quadCompose 45056 122880 512 (quadCompose 45056 122880 256 Astra22R300.rootShard22R300Sound (quadCompose 45312 122880 128 Astra22R301.rootShard22R301Sound (quadCompose 45440 122880 64 Astra22R302.rootShard22R302Sound Astra22R303.rootShard22R303Sound Astra22R304.rootShard22R304Sound Astra22R305.rootShard22R305Sound) Astra22R306.rootShard22R306Sound (quadCompose 45440 123008 64 (quadCompose 45440 123008 32 Astra22R307.rootShard22R307Sound Astra22R308.rootShard22R308Sound Astra22R309.rootShard22R309Sound Astra22R310.rootShard22R310Sound) Astra22R311.rootShard22R311Sound Astra22R312.rootShard22R312Sound Astra22R313.rootShard22R313Sound)) Astra22R314.rootShard22R314Sound Astra22R315.rootShard22R315Sound) (quadCompose 45568 122880 256 (quadCompose 45568 122880 128 Astra22R316.rootShard22R316Sound Astra22R317.rootShard22R317Sound Astra22R318.rootShard22R318Sound Astra22R319.rootShard22R319Sound) Astra22R320.rootShard22R320Sound Astra22R321.rootShard22R321Sound Astra22R322.rootShard22R322Sound) Astra22R323.rootShard22R323Sound (quadCompose 45568 123392 256 Astra22R324.rootShard22R324Sound (quadCompose 45824 123392 128 Astra22R325.rootShard22R325Sound Astra22R326.rootShard22R326Sound Astra22R327.rootShard22R327Sound Astra22R328.rootShard22R328Sound) (quadCompose 45568 123648 128 Astra22R329.rootShard22R329Sound Astra22R330.rootShard22R330Sound Astra22R331.rootShard22R331Sound Astra22R332.rootShard22R332Sound) Astra22R333.rootShard22R333Sound)) Astra22R334.rootShard22R334Sound (quadCompose 45056 123904 512 Astra22R335.rootShard22R335Sound (quadCompose 45568 123904 256 (quadCompose 45568 123904 128 Astra22R336.rootShard22R336Sound Astra22R337.rootShard22R337Sound Astra22R338.rootShard22R338Sound Astra22R339.rootShard22R339Sound) Astra22R340.rootShard22R340Sound Astra22R341.rootShard22R341Sound Astra22R342.rootShard22R342Sound) Astra22R343.rootShard22R343Sound (quadCompose 45568 124416 256 Astra22R344.rootShard22R344Sound Astra22R345.rootShard22R345Sound Astra22R346.rootShard22R346Sound Astra22R347.rootShard22R347Sound)) Astra22R348.rootShard22R348Sound)
+#print axioms rootShard22R044Sound
+end Tetrahedral.Stage3.Astra22R044
